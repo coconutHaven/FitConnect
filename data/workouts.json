@@ -1,0 +1,35 @@
+[
+  {
+    "id": "wb-001",
+    "name": "Beginner Full Body",
+    "description": "Bodyweight circuit covering push, pull, and legs. No equipment needed.",
+    "goal_tags": ["strength", "weight_loss"],
+    "muscle_groups": ["chest", "back", "legs", "core"],
+    "equipment_required": ["bodyweight"],
+    "difficulty": "beginner",
+    "duration_minutes": 30,
+    "contraindications": ["knee"]
+  },
+  {
+    "id": "db-001",
+    "name": "Dumbbell Upper Hypertrophy",
+    "description": "Upper-body volume session with dumbbells for muscle growth.",
+    "goal_tags": ["hypertrophy"],
+    "muscle_groups": ["chest", "back", "shoulders", "arms"],
+    "equipment_required": ["dumbbells"],
+    "difficulty": "intermediate",
+    "duration_minutes": 45,
+    "contraindications": ["shoulder"]
+  },
+  {
+    "id": "bb-001",
+    "name": "Barbell Strength Foundation",
+    "description": "Compound barbell lifts: squat, bench, and deadlift pattern work.",
+    "goal_tags": ["strength"],
+    "muscle_groups": ["legs", "chest", "back", "core"],
+    "equipment_required": ["barbell"],
+    "difficulty": "advanced",
+    "duration_minutes": 60,
+    "contraindications": ["lower_back", "knee"]
+  }
+]
